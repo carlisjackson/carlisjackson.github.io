@@ -89,6 +89,12 @@ function handleHallebotGenericCollisions() {
 
     }
   }
+  // start the death animation once health runs out
+  if (health <= 0 && currentAnimationType !== animationTypes.frontDeath) {
+    currentAnimationType = animationTypes.frontDeath;
+    frameIndex = 1;
+  }
+
 }
 
 function triggerLevelTransition() {
